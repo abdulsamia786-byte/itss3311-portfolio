@@ -11,7 +11,7 @@ Run the following command using Python 3:
 Enter your hero's level and the number of rounds you want to fight. The program automatically runs its tests before starting the battle.
 
 ## Screenshot
-![Program running]<img width="439" height="219" alt="image" src="https://github.com/user-attachments/assets/b97c0d79-3bf3-4ce7-a3a6-976f4d761e4d" />
+<img width="439" height="219" alt="image" src="https://github.com/user-attachments/assets/e2f8eba6-6b27-4948-8210-1e7bcfbf03d0" />
 
 
 ## Discussion Prompt
